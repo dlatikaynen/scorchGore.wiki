@@ -20,4 +20,4 @@ parameter:
 oomph 1 - 200  
   
 nerd fact:   
-_the Scorch Gore shot command processor, together with the shot engine, is accidentially Turing complete._
+_the Scorch Gore shot command processor, together with the shot engine, is accidentally Turing complete._
