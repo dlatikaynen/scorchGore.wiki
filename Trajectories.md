@@ -17,4 +17,4 @@ velocity 1 - 200
   
 causes a weird bouncing shot, levelling off at turret height  
 parameter:  
-oompf 1 - 200  
+oomph 1 - 200  
